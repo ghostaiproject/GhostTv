@@ -3,3 +3,8 @@ samsung-token.txt
 firetv-removed.txt
 *.png
 __pycache__/
+kodi-fix/stick/
+kodi-fix/xbox/
+kodi-fix/repo/
+kodi-fix/serve/
+kodi-fix/a*.json
